@@ -2,7 +2,19 @@
 
 > **Software Engineer & Maker** · Building pragmatic, high-performance, local-first software across **Applied AI & MCP**, **Native macOS (Swift)**, **Audio DSP (C++/JUCE)**, and **Self-Hosted Systems**.
 
-English · [🇮🇹 Italiano](#-su-di-me--progetti-in-evidenza)
+🇬🇧 **English** · [🇮🇹 Italiano](README.it.md)
+
+---
+
+## 👋 About Me
+
+Software engineer and maker passionate about systems engineering, signal processing, and applied artificial intelligence.
+
+I focus on building concrete, fast, data-sovereign software:
+- **Applied AI & Agentic Protocols**: native MCP servers, epistemic knowledge graphs, and multimodal pipelines (audio/video).
+- **Native macOS Utilities**: clean Swift/SwiftUI tools that live quietly in the menu bar with a minimal memory footprint.
+- **Audio DSP**: C++ digital signal processing algorithms for dynamic voice processing and analog audio modeling.
+- **Self-Hosted & Homelab**: resilient containerized architectures centered on SQLite, zero build steps, and strict security (anti-SSRF, session hashing).
 
 ---
 
@@ -44,20 +56,8 @@ Platforms      │ macOS Native · Linux / Homelab · Docker · Embedded / IoT
 
 ---
 
-## 🇮🇹 Su di Me & Progetti in Evidenza
-
-Sviluppatore software e maker appassionato di ingegneria dei sistemi, elaborazione del segnale e intelligenza artificiale applicata.
-
-Mi occupo di progettare software concreto, veloce e orientato al controllo dei dati:
-- **AI Applicata & Protocolli Agentici**: implementazione di server MCP nativi, grafi di conoscenza epistemici e pipeline multimodali (audio/video).
-- **Utility macOS Native**: strumenti puliti in Swift/SwiftUI che risiedono discretamente nella menu bar con impatto minimo sulla memoria.
-- **DSP Audio**: algoritmi ed elaborazione numerica dei segnali in C++ per l'elaborazione dinamica della voce e la modellazione audio analogica.
-- **Self-Hosted & Homelab**: architetture containerizzate robuste, incentrate su SQLite, zero build-step e sicurezza rigorosa (anti-SSRF, session hashing).
-
----
-
 ## 📬 Contacts & Support
 
 - **GitHub**: [@gaskb](https://github.com/gaskb)
 - **Email**: `matteo.gasparri@gmail.com`
-- **Support**: Se trovi utili i miei progetti open-source, puoi [offrirmi un caffè su Ko-fi ☕](https://ko-fi.com/gaskb).
+- **Support**: If you find my open-source projects useful, you can [buy me a coffee on Ko-fi ☕](https://ko-fi.com/gaskb).

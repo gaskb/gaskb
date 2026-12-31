@@ -10,7 +10,7 @@
 
 I'm a software engineer and maker with a passion for systems engineering, signal processing, and applied artificial intelligence.
 
-I build practical, efficient software with a strong focus on data sovereignty:
+In my work, I prioritize efficiency and data sovereignty:
 
 - **Applied AI & Agentic Protocols**: native MCP servers, epistemic knowledge graphs, and multimodal audio and video pipelines.
 - **Native macOS Utilities**: lightweight Swift and SwiftUI tools that run unobtrusively in the menu bar with a minimal memory footprint.
